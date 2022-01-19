@@ -9,6 +9,7 @@
 - [Markdown 작성을 위한 팁](https://github.com/JSY8869/Us-su/wiki/Markdown-%EC%9E%91%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%8C%81)
 - [Wiki side bar 수정방법](https://github.com/JSY8869/Us-su/wiki/Wiki-side-bar-%EC%88%98%EC%A0%95%EB%B0%A9%EB%B2%95)
 - [GRPC 관련 블로그 정리](https://github.com/JSY8869/Us-su/wiki/GRPC--%EA%B4%80%EB%A0%A8-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%A0%95%EB%A6%AC)
+- [2022 이머징 이슈](https://github.com/JSY8869/Senier-Project/wiki/2022-%EC%9D%B4%EB%A8%B8%EC%A7%95-%EC%9D%B4%EC%8A%88)
 
 # Preparations
 - [NGO, NPO 동향 조사](https://github.com/JSY8869/Us-su/wiki/NGO,-NPO-%EB%8F%99%ED%96%A5-%EC%A1%B0%EC%82%AC)
