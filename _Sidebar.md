@@ -1,6 +1,7 @@
 # raspberry coding tip
 - [라즈베리파이 c언어 코딩](https://github.com/JSY8869/Us-su/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-c%EC%96%B8%EC%96%B4-%EC%BD%94%EB%94%A9)
 - [라즈베리파이 파이썬 코딩](https://github.com/JSY8869/Us-su/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
+- [라즈베리파이 프로그램 자동 실행](https://github.com/JSY8869/Senier-Project/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EB%B6%80%ED%8C%85%EC%8B%9C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%9E%90%EB%8F%99-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
 
 # Tip or Information
 - [어플리케이션 제작 과정 정리](https://github.com/JSY8869/Us-su/wiki/%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95)
