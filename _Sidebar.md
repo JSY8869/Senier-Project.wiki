@@ -5,6 +5,7 @@
 - [PYQT 파이썬 GUI](https://github.com/JSY8869/Senier-Project/wiki/PyQt5-Tutorial---%ED%8C%8C%EC%9D%B4%EC%8D%AC%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-GUI-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8)
 - [라즈베리파이 아두이노 시리얼 통신](https://velog.io/@baduckie6231/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%EC%8B%9C%EB%A6%AC%EC%96%BC-%ED%86%B5%EC%8B%A0)
 - [라즈베리파이 시작하기](https://robotai.tistory.com/1)
+- [라즈베리파이 아두이노 usb 통신](https://throwexception.tistory.com/920)
 # Tip or Information
 - [어플리케이션 제작 과정 정리](https://github.com/JSY8869/Us-su/wiki/%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95)
 - [인공지능 학습용 데이터 무료 다운로드 페이지](https://github.com/JSY8869/Us-su/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%95%99%EC%8A%B5%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AC%B4%EB%A3%8C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%ED%8E%98%EC%9D%B4%EC%A7%80)
